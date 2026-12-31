@@ -25,15 +25,13 @@ const ventures = [
 function BrandMark() {
   return (
     <a className="brand" href="#top" aria-label="ADGO Ventures home">
-      <span className="brand-symbol" aria-hidden="true">
-        <span />
-        <span />
-        <span />
-      </span>
-      <span className="brand-name">
-        <strong>ADGO</strong>
-        <small>VENTURES</small>
-      </span>
+      <img
+        className="brand-logo"
+        src="/ADGO_Ventures_Logo_HD.png"
+        alt="ADGO Ventures"
+        width={58}
+        height={58}
+      />
     </a>
   );
 }
@@ -69,12 +67,15 @@ export default function Home() {
         <div className="hero-grain" aria-hidden="true" />
         <div className="hero-content">
           <div className="hero-overline"><span /> A DIFFERENT WAY FORWARD</div>
-          <div className="hero-emblem" aria-label="ADGO Ventures">
-            <div className="emblem-ring">
-              <div className="emblem-mark"><i /><i /><i /></div>
-              <span className="emblem-adgo">ADGO</span>
-              <span className="emblem-ventures">VENTURES</span>
-            </div>
+          <div className="hero-emblem">
+            <img
+              className="hero-logo"
+              src="/ADGO_Ventures_Logo_HD.png"
+              alt="ADGO Ventures official logo"
+              width={224}
+              height={224}
+              fetchPriority="high"
+            />
           </div>
           <h1 id="hero-title">Building what<br /><em>moves tomorrow.</em></h1>
           <p className="hero-copy">
