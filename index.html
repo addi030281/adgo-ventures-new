@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071d27">
+  <meta name="description" content="ADGO Ventures — Imagine more. Build beyond. A portfolio of ambitious ventures for a brighter tomorrow.">
+  <title>ADGO Ventures — Imagine More. Build Beyond.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section class="hero" id="home" aria-label="ADGO Ventures introduction">
+      <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="">
+        <source src="https://videos.pexels.com/video-files/17428422/17428422-hd_1920_1080_30fps.mp4" type="video/mp4">
+      </video>
+      <div class="hero__fallback" aria-hidden="true"></div>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="hero__grain" aria-hidden="true"></div>
+      <div class="gold-orbit gold-orbit--one" aria-hidden="true"></div>
+      <div class="gold-orbit gold-orbit--two" aria-hidden="true"></div>
+
+      <header class="site-header">
+        <a class="brand brand--header" href="#home" aria-label="ADGO Ventures home">
+          <span class="brand__word">ADGO</span><span class="brand__sub">VENTURES</span>
+        </a>
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a class="active" href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#ventures">Our Ventures</a>
+          <a href="#innovation">Innovation</a>
+          <a href="#partnerships">Partnerships</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="connect-link" href="#contact">Let's connect <span aria-hidden="true">→</span></a>
+      </header>
+
+      <div class="hero__content">
+        <div class="brand brand--hero" aria-label="ADGO Ventures">
+          <span class="brand__word">ADGO</span>
+          <span class="brand__sub">VENTURES</span>
+        </div>
+        <h1><span>Imagine more.</span> <strong>Build beyond.</strong></h1>
+        <p class="hero__tagline">A portfolio of ambitious ventures for a brighter tomorrow.</p>
+        <button class="story-button" type="button" aria-haspopup="dialog" aria-controls="story-dialog">
+          <span class="story-button__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5z"/></svg></span>
+          <span>Watch our story</span><i></i>
+        </button>
+      </div>
+
+      <a class="scroll-cue" href="#about">
+        <span>Scroll to explore</span>
+        <svg viewBox="0 0 24 42" aria-hidden="true"><path d="M12 1v34m-9-9 9 10 9-10"/></svg>
+      </a>
+      <div class="hero__edge-label" aria-hidden="true">VISION · VENTURE · VALUE</div>
+    </section>
+
+    <section class="intro-section" id="about">
+      <p class="eyebrow">The ADGO perspective</p>
+      <h2>Ideas with ambition.<br><em>Ventures with purpose.</em></h2>
+      <p>We bring bold thinking, entrepreneurial energy and long-term vision together to build what comes next.</p>
+    </section>
+    <section class="quiet-section" id="ventures"><span>01 / Our ventures</span><h2>Building beyond boundaries.</h2></section>
+    <section class="quiet-section quiet-section--dark" id="innovation"><span>02 / Innovation</span><h2>Tomorrow starts with imagination.</h2></section>
+    <section class="quiet-section" id="partnerships"><span>03 / Partnerships</span><h2>Better futures are built together.</h2></section>
+    <footer id="contact"><a class="brand brand--footer" href="#home"><span class="brand__word">ADGO</span><span class="brand__sub">VENTURES</span></a><p>Imagine more. Build beyond.</p><a href="mailto:hello@adgoventures.com">Let's connect ↗</a></footer>
+  </main>
+
+  <dialog class="story-dialog" id="story-dialog" aria-label="Watch our story">
+    <button class="story-dialog__close" type="button" aria-label="Close video">×</button>
+    <div class="story-dialog__inner">
+      <p class="eyebrow">ADGO Ventures</p>
+      <h2>Imagine more.<br><em>Build beyond.</em></h2>
+      <p>Our story is being prepared. Get in touch to start a conversation.</p>
+      <a href="mailto:hello@adgoventures.com">Connect with us ↗</a>
+    </div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
